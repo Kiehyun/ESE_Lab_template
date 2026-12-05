@@ -34,3 +34,11 @@ Thumbs.db
 # Synology 등 동기화 충돌 사본
 *_Conflict.*
 *_9900x-ubuntu_*
+
+# Secrets — never commit
+.parksparks_secret
+**/.parksparks_secret
+
+# 참고문헌 원문 PDF(저작권) — 커밋하지 않음
+References/**/*.pdf
+**/ref/*.pdf
