@@ -25,6 +25,9 @@ __pycache__/
 *.pyc
 
 # OS
+# Claude Code personal settings
+.claude/settings.local.json
+
 Thumbs.db
 .DS_Store
 

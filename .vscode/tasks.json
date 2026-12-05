@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ESE: 환경 점검",
+      "detail": "Git·LaTeX·Python·AI 에이전트 설치 상태만 확인합니다(아무것도 설치하지 않음)",
+      "type": "shell",
+      "windows": { "command": "powershell -ExecutionPolicy Bypass -File setup/setup.ps1" },
+      "osx": { "command": "bash setup/setup.sh" },
+      "linux": { "command": "bash setup/setup.sh" },
+      "problemMatcher": []
+    },
+    {
+      "label": "ESE: 환경 설치(VS Code 확장)",
+      "detail": ".vscode/extensions.json 의 권장 확장을 설치합니다",
+      "type": "shell",
+      "windows": { "command": "powershell -ExecutionPolicy Bypass -File setup/setup.ps1 -Extensions" },
+      "osx": { "command": "bash setup/setup.sh --extensions" },
+      "linux": { "command": "bash setup/setup.sh --extensions" },
+      "problemMatcher": []
+    },
+    {
+      "label": "ESE: 환경 설치(전체)",
+      "detail": "VS Code 확장 + AI 에이전트 CLI + conda 환경(knue-python) + 논문 스킬 전역 설치",
+      "type": "shell",
+      "windows": { "command": "powershell -ExecutionPolicy Bypass -File setup/setup.ps1 -All" },
+      "osx": { "command": "bash setup/setup.sh --all" },
+      "linux": { "command": "bash setup/setup.sh --all" },
+      "problemMatcher": []
+    },
+    {
+      "label": "ESE: 학위논문 빌드(KNUE_thesis)",
+      "type": "shell",
+      "options": { "cwd": "${workspaceFolder}/KNUE_thesis" },
+      "windows": { "command": ".\KNUE_thesis_main_build.cmd build" },
+      "osx": { "command": "bash ./KNUE_thesis_main_build.sh build" },
+      "linux": { "command": "bash ./KNUE_thesis_main_build.sh build" },
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}

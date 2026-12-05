@@ -17,3 +17,4 @@
 - [6-CLAUDE_CODE_SETUP.md](6-CLAUDE_CODE_SETUP.md) — 노트/문서
 - [7-LLMWIKI_GUIDE.md](7-LLMWIKI_GUIDE.md) — 노트/문서
 - [8-KNUE_THESIS_TEMPLATE_USAGE.md](8-KNUE_THESIS_TEMPLATE_USAGE.md) — 노트/문서
+- [9-VSCODE_AI_AGENT_GUIDE.md](9-VSCODE_AI_AGENT_GUIDE.md) — VS Code 기본 사용법: 환경 설치·AI 에이전트(Claude Code·Codex·Gemini)·논문 스킬·llmwiki

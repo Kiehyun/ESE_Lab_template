@@ -1,0 +1,14 @@
+{
+  // 이 저장소를 VS Code로 열면 아래 확장을 설치하라는 알림이 뜹니다.
+  // 한 번에 설치하려면: 터미널 > 작업 실행(Run Task) > "ESE: 환경 설치(VS Code 확장)"
+  "recommendations": [
+    "James-Yu.latex-workshop",
+    "anthropic.claude-code",
+    "openai.chatgpt",
+    "Google.gemini-cli-vscode-ide-companion",
+    "ms-python.python",
+    "ms-toolsai.jupyter",
+    "foam.foam-vscode",
+    "DavidAnson.vscode-markdownlint"
+  ]
+}

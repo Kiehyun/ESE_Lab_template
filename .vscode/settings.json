@@ -1,0 +1,48 @@
+{
+  // ── 공통 ─────────────────────────────────────────────
+  "files.encoding": "utf8",
+  "files.eol": "auto",
+  "files.autoSave": "onFocusChange",
+  "editor.wordWrap": "on",
+  "files.exclude": {
+    "**/*.aux": true, "**/*.bbl": true, "**/*.bcf": true, "**/*.blg": true,
+    "**/*.fdb_latexmk": true, "**/*.fls": true, "**/*.lof": true, "**/*.lot": true,
+    "**/*.out": true, "**/*.run.xml": true, "**/*.synctex.gz": true, "**/*.toc": true,
+    "**/*.nav": true, "**/*.snm": true, "**/*.xdv": true, "**/.texmf-cache": true
+  },
+  "search.exclude": { "**/*.pdf": true, "**/.texmf-cache": true },
+
+  // ── LaTeX Workshop: Ctrl+Alt+B 로 빌드 ────────────────
+  // 학위논문·JKASE·JKESS·Beamer·Poster는 LuaLaTeX(기본), RISE·TPT 영문본은 pdfLaTeX.
+  // 레시피는 Ctrl+Alt+B 대신 왼쪽 TeX 아이콘 > Build LaTeX project 에서 고를 수 있습니다.
+  "latex-workshop.latex.autoBuild.run": "never",
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.latex.recipes": [
+    { "name": "latexmk (LuaLaTeX + biber)", "tools": ["latexmk-lua"] },
+    { "name": "latexmk (pdfLaTeX)", "tools": ["latexmk-pdf"] }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "latexmk-lua",
+      "command": "latexmk",
+      "args": ["-lualatex", "-shell-escape", "-synctex=1", "-interaction=nonstopmode", "-file-line-error", "%DOC%"]
+    },
+    {
+      "name": "latexmk-pdf",
+      "command": "latexmk",
+      "args": ["-pdf", "-synctex=1", "-interaction=nonstopmode", "-file-line-error", "%DOC%"]
+    }
+  ],
+  "latex-workshop.view.pdf.viewer": "tab",
+  "latex-workshop.latex.autoClean.run": "onFailed",
+
+  // ── Markdown / llmwiki ───────────────────────────────
+  // Foam 확장이 [[위키링크]] 자동완성·이동·백링크를 VS Code에서 제공합니다(Obsidian 없이도 볼트 탐색).
+  "foam.files.ignore": ["**/.git/**", "**/.obsidian/**", "**/.texmf-cache/**", "**/node_modules/**"],
+  "markdown.validate.enabled": false,
+  "markdownlint.config": { "MD013": false, "MD033": false, "MD041": false, "MD060": false, "MD034": false },
+
+  // ── Python ───────────────────────────────────────────
+  // setup 스크립트로 만든 conda 환경 knue-python 을 선택하세요(Ctrl+Shift+P > Python: Select Interpreter).
+  "python.terminal.activateEnvironment": true
+}
