@@ -34,7 +34,7 @@ pdf: "Keeling_1960-Concentration and isotopic abundances of CO2.pdf"
 - (원문에서 인용할 문장을 쪽수와 함께 옮겨 적으세요.) 예: "…" (p. 201)
 
 ## 이 연구실 자료와의 연결
-- [[04_Mauna_Loa_CO2_Climate_Change]] — 마우나로아 CO₂ 시계열 분석 실습과 직접 연결.
+- `04_Mauna_Loa_CO2_Climate_Change`(실습 노트, 이 템플릿에는 미포함) — 마우나로아 CO₂ 시계열 분석 실습과 직접 연결.
 - 관련 개념: 킬링 곡선, 탄소순환, 기후변화 관측.
 
 ## 본문 인용 방법 (LaTeX)

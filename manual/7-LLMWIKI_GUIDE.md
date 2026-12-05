@@ -29,7 +29,7 @@
 
 ## 실전 활용 팁
 
-1. **AI에게 물어볼 때 `[[노트 이름]]`을 그대로 언급하세요.** "지난번에 정리한 [[Gummer_2015-Building a Conceptual Framework for Data Literacy]] 요약해서 3-Methods에 넣어줘"처럼 쓰면, AI가 파일을 검색해 맞는 노트를 정확히 찾아 맥락으로 삼기 쉽습니다.
+1. **AI에게 물어볼 때 `[[노트 이름]]`을 그대로 언급하세요.** "지난번에 정리한 `[[Gummer_2015-Building a Conceptual Framework for Data Literacy]]` 요약해서 3-Methods에 넣어줘"처럼 쓰면, AI가 파일을 검색해 맞는 노트를 정확히 찾아 맥락으로 삼기 쉽습니다.
 2. **작업이 끝나면 "worklog에 남겨줘"라고 요청하세요.** 이 한마디로 AI가 [worklog/README.md](../worklog/README.md) 형식에 맞춰 로그를 남기고, 이는 다음 세션의 AI가 이어받을 "기억"이 됩니다.
 3. **새 노트를 쓸 때 frontmatter의 tags를 일관되게 답니다.** `#핵심`, `#방법론`처럼 미리 쓰던 태그를 재사용하면, 나중에 "핵심 태그 문헌만 요약해줘" 같은 요청에 AI가 정확히 답할 수 있습니다.
 4. **MOC와 README를 최신 상태로 유지하세요.** 새 폴더나 문서를 추가했는데 `_MOC.md`에 링크를 안 걸어두면, AI가 전체 저장소를 grep해서 찾아야 해 느려지고 놓칠 수도 있습니다. 노트 하나 추가할 때 MOC 한 줄 추가를 습관으로 삼으세요.

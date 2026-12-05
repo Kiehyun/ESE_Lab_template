@@ -71,11 +71,11 @@ tags: [과학의 본성, NOS, 컬렉션, MOC]
 
 `nos-syllabus-design` 스킬로 위 문헌 + 국내외 대학 실라버스 + 표준을 종합해 만든 결과물(`../NOS_syllabus_design/`):
 
-- 📐 [[_예비 과학교사 NOS 교과목 설계]] — 문헌 41편 + 대학 실라버스 257개 + 표준(NGSS·NSES·IB·2022개정·
+- 📐 `_예비 과학교사 NOS 교과목 설계`(템플릿 미포함) — 문헌 41편 + 대학 실라버스 257개 + 표준(NGSS·NSES·IB·2022개정·
   과학철학 사조)에서 NOS 개념·진술문을 추출·위계화(공간 8군집 × 시간 7단계)해 **예비 과학교사용
   2과목 6학점 계열형(SMK→PCK) Scope & Sequence**로 설계.
 - 📚 대학 실라버스 수집 목록(`NOS_syllabus_design/실라버스_수집_목록.md`) — **10개 기관 클러스터 강의 257개**
   (국내: 서울대·고려대·전북대·KAIST·POSTECH 등 / 해외: Cambridge·LSE·UCL·Pittsburgh·Indiana·Harvard 등).
-- 📑 [[NOS_개념·진술문_전체목록]] — 9개 자료원에서 추출한 전체 개념 248개·진술문 139개(차원별 참조표).
+- 📑 `NOS_개념·진술문_전체목록`(템플릿 미포함) — 9개 자료원에서 추출한 전체 개념 248개·진술문 139개(차원별 참조표).
 - 🧩 스킬 정의: `../.claude/skills/nos-syllabus-design/SKILL.md`.
 

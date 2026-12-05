@@ -5,7 +5,6 @@
 - ⬆ [상위 폴더로](..)
 
 ## 파일
-- [.parksparks_secret](.parksparks_secret) — 파일
 - [download_missing_ref_pdfs.py](download_missing_ref_pdfs.py) — Python 스크립트
 - [download_missing_ref_pdfs__code.md](download_missing_ref_pdfs__code.md) — 노트/문서
 - [example_analysis.py](example_analysis.py) — Python 스크립트
