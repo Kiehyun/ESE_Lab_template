@@ -9,7 +9,27 @@
 
 - `_MOC.md` — 볼트 전체 지도(진입점)
 - `manual/7-LLMWIKI_GUIDE.md` — 이 볼트를 사람+AI가 함께 쓰는 방법
-- `manual/` 1~8번 — LaTeX 기초, 설치, Obsidian, Claude Code, 각 템플릿(KNUE_thesis 등) 사용법
+- `manual/` 1~9번 — LaTeX 기초, 설치, Obsidian, Claude Code, 각 템플릿(KNUE_thesis 등) 사용법, VS Code·AI 에이전트 사용법
+- 각 템플릿 폴더의 `Readme__*.md` — 그 템플릿의 파일 구조·빌드·작성법
+
+## 작업 환경
+
+- 기본 편집 환경은 **VS Code**다(LaTeX Workshop으로 빌드, AI 에이전트는 통합 터미널 또는 확장 패널). 설정은 `.vscode/`(권장 확장·빌드 레시피·작업), 설치·점검은 `setup/setup.ps1`(Windows)·`setup/setup.sh`(macOS/Linux). 안내: `manual/9-VSCODE_AI_AGENT_GUIDE.md`.
+- Obsidian은 노트 탐색(그래프·백링크)용 선택 도구다. VS Code에서는 Foam 확장이 `[[위키링크]]`를 처리한다.
+
+## 논문 작성 스킬
+
+`.claude/skills/<이름>/SKILL.md`에 논문 작업 절차가 있다. **요청이 아래 작업에 해당하면 먼저 해당 SKILL.md를 읽고 그 절차를 따른다.**
+Claude Code는 이 폴더의 스킬을 자동으로 불러온다. Codex·Gemini 등 다른 도구도 같은 파일을 직접 읽어 따른다.
+
+| 스킬 | 언제 |
+|---|---|
+| `ese-thesis-writing` | 학위논문(KNUE_thesis) 장·초록·표지·표/그림·인용 작성과 수정 |
+| `ese-latex-build` | 템플릿 빌드, 빌드 오류·경고 진단 |
+| `ese-reference-notes` | 참고문헌 PDF·요약 노트·BibTeX 추가와 정리 |
+| `ese-journal-submission` | JKASE·JKESS·RISE·TPT 투고 원고 변환, 투고 규정 점검 |
+| `ese-manuscript-review` | 투고·심사 전 자체 심사 보고서 |
+| `ese-worklog` | 작업 종료 시 worklog 작성 |
 
 ## 작업 기록 (필수)
 

@@ -1,0 +1,22 @@
+# conda 환경: knue-python
+# 만들기:  conda env create -f setup/environment.yml
+# 갱신:    conda env update -f setup/environment.yml --prune
+name: knue-python
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - openpyxl
+  - networkx
+  - jupyter
+  - ipykernel
+  - requests
+  - pymupdf
+  - pip
+  - pip:
+      - pypdf

@@ -21,6 +21,13 @@ tags: [MOC, index, 볼트지도]
 - [[6-CLAUDE_CODE_SETUP]] — VS Code PowerShell에서 Claude Code 사용
 - [[7-LLMWIKI_GUIDE]] — 이 볼트를 사람+AI가 함께 쓰는 위키(llmwiki)로 활용하기
 - [[8-KNUE_THESIS_TEMPLATE_USAGE]] — KNUE_thesis 템플릿 파일 구조·빌드·석사박사 전환 등 양식 사용법
+- [[9-VSCODE_AI_AGENT_GUIDE]] — **처음이면 여기부터**: VS Code 하나로 논문 쓰기(환경 설치·AI 에이전트·논문 스킬·llmwiki)
+
+## 🤖 AI 에이전트 규칙 · 논문 스킬
+
+- [AGENTS.md](AGENTS.md) — Claude Code·Codex·Gemini CLI 공통 규칙(작업 기록·개인정보·스킬 목록)
+- `.claude/skills/` — 논문 작성 스킬: `ese-thesis-writing` · `ese-latex-build` · `ese-reference-notes` · `ese-journal-submission` · `ese-manuscript-review` · `ese-worklog`
+- `setup/` — 환경 점검·설치 스크립트(`setup.ps1` / `setup.sh`), conda 환경(`environment.yml`)
 
 ## 📝 연구 단계별 템플릿
 
@@ -40,7 +47,7 @@ tags: [MOC, index, 볼트지도]
 
 ## 🧪 NOS 교과목 설계 (NOS_syllabus_design)
 
-> NOS 교과목 설계 자료(`NOS_syllabus_design/`: 실라버스 수집표·최종 설계 문서·개념·진술문 목록)는 이 공개 템플릿에 포함되어 있지 않습니다. 필요하면 Claude Code 스킬 `nos-syllabus-design`으로 각자 볼트에서 만들어 쓰세요.
+> NOS 교과목 설계 자료(`NOS_syllabus_design/`: 실라버스 수집표·최종 설계 문서·개념·진술문 목록)는 이 공개 템플릿에 포함되어 있지 않습니다.
 
 ## 🛠️ 공용 코드 (code)
 

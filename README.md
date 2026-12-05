@@ -4,7 +4,27 @@
 
 > 🗺️ **볼트 지도(MOC):** 볼트 전체를 한눈에 탐색하려면 [_MOC.md](_MOC.md)를 여세요. (Obsidian에서 열면 그래프로 연결됩니다.)
 
-> **권장 사용 방식 — Obsidian 볼트로 열기.** 이 저장소는 그 자체로 하나의 **Obsidian 볼트**입니다(볼트 설정 `.obsidian/`이 함께 들어 있어 내려받으면 바로 볼트가 됩니다). 내려받은 뒤 **Obsidian에서 폴더째 "Open folder as vault"로 여는 것을 기본 사용 방식으로 권장합니다.** 그러면 템플릿·안내문·문헌 노트·연구 일지·AI 작업 일지가 한 화면에서 연결됩니다. LaTeX 편집과 빌드는 그대로 VS Code나 Overleaf에서 하면 되고, 두 도구를 함께 열어 두어도 충돌하지 않습니다. 자세한 방법은 [5-OBSIDIAN_VAULT_SETUP.md](manual/5-OBSIDIAN_VAULT_SETUP.md)를 참고하세요.
+> **권장 사용 방식 — VS Code로 폴더 열기.** 내려받은 저장소 폴더를 **VS Code에서 `File > Open Folder`로 엽니다.** LaTeX 편집·빌드(`Ctrl+Alt+B`), 문헌 노트, Python 분석, AI 코딩 에이전트(Claude Code·Codex·Gemini)를 한 창에서 씁니다. 권장 확장·빌드 설정·논문 작성 스킬·AI 공통 규칙이 저장소에 들어 있어 폴더를 열면 바로 적용됩니다. 노트를 그래프로 둘러보고 싶으면 같은 폴더를 Obsidian 볼트로 함께 열어도 됩니다([5-OBSIDIAN_VAULT_SETUP.md](manual/5-OBSIDIAN_VAULT_SETUP.md)).
+
+## 처음 5분: VS Code로 시작하기
+
+```powershell
+git clone https://github.com/Kiehyun/ESE_Lab_template.git
+code ESE_Lab_template
+```
+
+1. VS Code 오른쪽 아래 **권장 확장 설치** 알림에서 `모두 설치`를 누릅니다(LaTeX Workshop, Claude Code, Codex, Gemini, Python, Foam 등).
+2. `터미널 > 작업 실행(Run Task)` → **ESE: 환경 점검**으로 Git·LaTeX·conda·AI 도구 설치 상태를 확인합니다. 필요하면 **ESE: 환경 설치(전체)** 를 실행합니다.
+3. 통합 터미널에서 `claude`(또는 `codex`, `gemini`)를 실행해 로그인한 뒤, "학위논문 빌드해줘"처럼 자연어로 요청합니다.
+
+| 저장소에 들어 있는 것 | 위치 | 하는 일 |
+| --- | --- | --- |
+| AI 공통 규칙 | `AGENTS.md` (`CLAUDE.md`, `.gemini/settings.json`이 참조) | 모든 AI 도구가 같은 규칙(작업 기록·개인정보·스킬 사용)을 따름 |
+| 논문 작성 스킬 6종 | `.claude/skills/` | 학위논문 작성, 빌드·오류 진단, 참고문헌 노트·BibTeX, 학술지 투고 변환, 자체 심사, 작업 일지 |
+| VS Code 설정 | `.vscode/` | 권장 확장, LaTeX 빌드 레시피, 작업 메뉴 |
+| 설치 스크립트 | `setup/` | 환경 점검, 확장·AI CLI·conda 환경·스킬 설치 |
+
+자세한 안내: **[9-VSCODE_AI_AGENT_GUIDE.md](manual/9-VSCODE_AI_AGENT_GUIDE.md)**
 
 처음 사용하는 경우에는 아래 순서대로 문서를 확인하면 됩니다.
 
@@ -12,6 +32,7 @@
 
 | 목적 | 먼저 볼 문서 |
 | --- | --- |
+| **VS Code에서 환경 설치·AI 에이전트·논문 스킬 사용하기(처음이면 여기부터)** | [9-VSCODE_AI_AGENT_GUIDE.md](manual/9-VSCODE_AI_AGENT_GUIDE.md) |
 | LaTeX 자체가 무엇이고 어떻게 동작하는지 알아보기 | [1-LATEX_BASICS.md](manual/1-LATEX_BASICS.md) |
 | Overleaf에서 학위논문 프로젝트 만들기 | [2-OVERLEAF_THESIS_PROJECT.md](manual/2-OVERLEAF_THESIS_PROJECT.md) |
 | Windows 개인 PC에 LaTeX을 설치해서 학위논문 작성하기 | [3-VSCODE_TeXLive_SETUP.md](manual/3-VSCODE_TeXLive_SETUP.md) |
